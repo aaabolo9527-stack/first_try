@@ -1,2 +1,3 @@
 # first_try
-a try
+第一次用
+这是大一c语言课设
